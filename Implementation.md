@@ -1,5 +1,6 @@
 ## Languages
   Java
-  XML
-## Graphics / Audio:
+  JSON
+## Graphics
+   / Audio:
   Probably .PNG spritesheets with .WAV audio
