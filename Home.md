@@ -1,1 +1,1 @@
-Welcome to the Mekton_Online wiki!
+Mekton Online is a project to make a GMUD engine in Java & JSON.
