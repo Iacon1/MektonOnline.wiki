@@ -6,7 +6,7 @@ This denotes multiple commands are to be executed simultaneously.
 # As defined in [Account.runCommand](https://github.com/Iacon1/MektonOnline/blob/main/src/GameEngine/Server/Account.java)
 ## **@x** [command]
 This denotes that the command should be forwarded to a specific entity, with id _x_.
-# As defined in [BaseModule's ParsingCommand] (https://github.com/Iacon1/MektonOnline/blob/main/src/Modules/BaseModule/Commands/ParsingCommand.java)
+# As defined in [BaseModule's ParsingCommand](https://github.com/Iacon1/MektonOnline/blob/main/src/Modules/BaseModule/Commands/ParsingCommand.java)
 ## [command] **-x** y
 This denotes that the command should run with parameter _x_ set to value _y_.
 ## [command] **-x**
