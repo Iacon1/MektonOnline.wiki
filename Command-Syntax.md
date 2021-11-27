@@ -1,6 +1,7 @@
 This page specifies the usage of commands as defined by different areas of the code.
 
 # As defined in [GameServer.runCommand](https://github.com/Iacon1/MektonOnline/blob/main/src/GameEngine/Server/GameServer.java)
+Commands are case-insensitive.
 ## [command \#1]**;** [command \#2]
 This denotes multiple commands are to be executed simultaneously.
 # As defined in [Account.runCommand](https://github.com/Iacon1/MektonOnline/blob/main/src/GameEngine/Server/Account.java)
